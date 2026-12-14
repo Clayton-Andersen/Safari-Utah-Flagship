@@ -81,7 +81,7 @@ const faqItems = [
   {
     question: "What if I need to cancel a tour booked with a gift voucher?",
     answer:
-      "Once a gift voucher is redeemed for a scheduled tour, Safari Utah’s standard cancellation and refund policy applies. If you cancel less than 24 hours before the scheduled start time (local time), the booking is non-refundable. Any refund issued to the original payment method goes to the original payer, not the gift recipient.",
+      "Once a gift voucher is redeemed for a scheduled tour, Safari Utah’s standard cancellation and refund policy applies. Cancel at least 24 hours before the scheduled start time for a full refund. Cancellations less than 24 hours before the start time are non-refundable. All times are local to the tour. Any monetary refund goes to the original payer via their original payment method, not to the gift recipient.",
   },
   {
     question: "When do gift experiences expire?",
