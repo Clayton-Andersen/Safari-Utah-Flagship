@@ -1,5 +1,6 @@
 import BokunButton from "@/components/shared/BokunButton";
 import type { BookingProduct } from "@/lib/booking";
+import { showWinterOperationsNotice } from "@/lib/seasonal";
 
 type BookingActionsProps = {
   product: BookingProduct;
@@ -14,6 +15,11 @@ export default function BookingActions({
 }: BookingActionsProps) {
   return (
     <div className="flex w-full min-w-0 flex-col gap-3">
+      {showWinterOperationsNotice() && (
+        <p className="rounded-xl border border-sand/25 bg-sand/[0.06] px-3 py-2 text-xs leading-5 text-sand">
+          Tours resume January 9, 2027. Tour dates are subject to availability.
+        </p>
+      )}
       <BokunButton
         buttonId={product.buttonId!}
         dataSrc={product.dataSrc!}
