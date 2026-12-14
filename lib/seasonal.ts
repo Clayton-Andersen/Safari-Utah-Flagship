@@ -12,3 +12,10 @@ export function isHolidayGiftSeason(date: Date = new Date()): boolean {
 
   return month === 11 || month === 12 || (month === 1 && day <= 2);
 }
+
+// Midnight on January 9, 2027 in Salt Lake City (Mountain Standard Time).
+const winterTourResumption = Date.parse("2027-01-09T00:00:00-07:00");
+
+export function showWinterOperationsNotice(date: Date = new Date()): boolean {
+  return date.getTime() < winterTourResumption;
+}

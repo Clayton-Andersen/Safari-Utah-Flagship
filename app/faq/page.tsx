@@ -71,12 +71,17 @@ const faqItems = [
   {
     question: "Do I need to choose a date when purchasing a gift?",
     answer:
-      "No. A gift experience can be purchased without selecting a tour date. The recipient chooses a departure from available dates when they are ready.",
+      "No. You can purchase a gift experience without selecting a tour date. The recipient chooses their preferred date when they are ready to book, subject to availability. A voucher does not reserve a departure.",
   },
   {
     question: "How does someone redeem their gift experience?",
     answer:
       "The recipient chooses the corresponding experience and an available departure on SafariUtah.com, then applies the gift card code in the Gift Card field at Bókun checkout. Redemption is subject to the experience and categories included on that gift.",
+  },
+  {
+    question: "What if I need to cancel a tour booked with a gift voucher?",
+    answer:
+      "Once a gift voucher is redeemed for a scheduled tour, Safari Utah’s standard cancellation and refund policy applies. If you cancel less than 24 hours before the scheduled start time (local time), the booking is non-refundable. Any refund issued to the original payment method goes to the original payer, not the gift recipient.",
   },
   {
     question: "When do gift experiences expire?",

@@ -5,7 +5,11 @@ import SkipLink from "@/components/shared/SkipLink";
 import Header from "@/components/layout/Header";
 import Footer from "@/components/layout/Footer";
 import HolidayGiftBanner from "@/components/layout/HolidayGiftBanner";
-import { holidayGiftDismissalCookie, isHolidayGiftSeason } from "@/lib/seasonal";
+import {
+  holidayGiftDismissalCookie,
+  isHolidayGiftSeason,
+  showWinterOperationsNotice,
+} from "@/lib/seasonal";
 import { cookies } from "next/headers";
 
 const geistSans = Geist({
@@ -135,6 +139,17 @@ export default async function RootLayout({
           }}
         />
         <SkipLink />
+        {showWinterOperationsNotice() && (
+          <aside
+            aria-label="Tour operations notice"
+            className="border-b border-sand/20 bg-sand text-night"
+          >
+            <p className="mx-auto max-w-7xl px-4 py-2.5 text-center text-sm leading-5 sm:px-6">
+              <strong>Tours resume January 9, 2027.</strong>{" "}
+              Gift vouchers and future tour bookings are still available online.
+            </p>
+          </aside>
+        )}
         <HolidayGiftBanner initiallyVisible={showHolidayGiftBanner} />
         <Header />
         <main id="main-content">{children}</main>
